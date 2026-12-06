@@ -74,16 +74,17 @@ README.md, CONTRIBUTING.md, CHANGELOG.md
 | `kitchen-brigade` | `avegancafe/kitchen-brigade` |
 | `beadwork` | `avegancafe/beadwork` |
 | `session-management` | `avegancafe/session-management` |
-| `linear-todos` | `avegancafe/linear-todos` |
-| `avegancafe` | `avegancafe/claude-plugin-avegancafe` |
 | `juliet` | `avegancafe/claude-plugin-juliet` |
-| `duet` | `avegancafe/claude-plugin-duet` |
 | `hairline` | `avegancafe/claude-plugin-hairline` |
 | `task-graph` | `avegancafe/claude-plugin-task-graph` |
 | `ascii-magic-art` | `avegancafe/ascii-magic-art` (a fork of upstream, so it keeps upstream's name) |
 
 `avegancafe`, `juliet` and `duet` were vendored here under `plugins/` until
 marketplace 3.10.0; each moved to its own repo with its history.
+
+`avegancafe`, `duet` and `linear-todos` moved to the private marketplace,
+`avegancafe/avegancafe-private-marketplace`, in 4.0.0. Changes to their entries go
+there, not here.
 
 > Note: `beadwork` was the `avegancafe` grab-bag plugin (repo
 > `avegancafe/avegancafe-plugin`) until 2.0.0, when it became a dedicated beads
@@ -95,9 +96,9 @@ Every entry uses a `url` source:
 
 ```json
 {
-  "name": "duet",
-  "source": { "source": "url", "url": "https://github.com/avegancafe/claude-plugin-duet.git" },
-  "version": "0.3.0"
+  "name": "juliet",
+  "source": { "source": "url", "url": "https://github.com/avegancafe/claude-plugin-juliet.git" },
+  "version": "1.1.1"
 }
 ```
 

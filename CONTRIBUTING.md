@@ -28,7 +28,7 @@ in one PR:
 
 1. Make the plugin its own repo (new ones are named `avegancafe/claude-plugin-<name>`).
 2. Copy `release.yml` from an existing plugin repo (e.g.
-   `avegancafe/claude-plugin-duet`, `.github/workflows/release.yml`) and set its
+   `avegancafe/claude-plugin-juliet`, `.github/workflows/release.yml`) and set its
    `MARKETPLACE_DISPATCH_TOKEN` secret (`gh secret set MARKETPLACE_DISPATCH_TOKEN -R avegancafe/<repo>`,
    same fine-grained PAT: this repo only, Contents read & write). Without it the
    entry silently stops tracking releases.
