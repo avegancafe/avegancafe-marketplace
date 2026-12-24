@@ -7,7 +7,7 @@
     "url": "https://github.com/avegancafe"
   },
   "metadata": {
-    "version": "4.0.0"
+    "version": "4.1.0"
   },
   "plugins": [
     {
@@ -78,6 +78,16 @@
       },
       "version": "0.1.0",
       "description": "734 animated ASCII art pieces (MIT, a fork of kailashsr38/ascii-magic-art) with two skills: embed-ascii-art drops a piece into a web page, README or terminal, self-hosted and themed to the page; make-ascii-piece writes a new piece by hand, as lettering, or from a photo, and validates it.",
+      "category": "productivity"
+    },
+    {
+      "name": "ghost",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/avegancafe/ghost-plugin.git"
+      },
+      "version": "0.1.0",
+      "description": "Removes your own info from data brokers and people search sites. Finds the sites that list you with a dynamic workflow that double-checks each match, writes the removal requests, submits them only after you say yes, and keeps a tracker for a weekly recheck.",
       "category": "productivity"
     }
   ]
