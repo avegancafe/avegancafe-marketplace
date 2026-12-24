@@ -19,6 +19,7 @@ My personal [Claude Code](https://docs.anthropic.com/en/docs/claude-code) plugin
 | [**hairline**](https://github.com/avegancafe/claude-plugin-hairline) | Hairline figures: isometric line-drawing animations that answer the pointer, as one self-contained HTML file. `hairline-create` draws one from an idea; `hairline-adopt` rebuilds an SVG as one. From Lucas Marques' MIT-licensed hairline skills. |
 | [**ascii-magic-art**](https://github.com/avegancafe/ascii-magic-art) | 734 animated ASCII art pieces (MIT, a fork of kailashsr38/ascii-magic-art) plus two skills: `embed-ascii-art` puts a piece on a web page, README or terminal, self-hosted and themed to the page; `make-ascii-piece` writes a new one by hand, as lettering, or from a photo. |
 | [**task-graph**](https://github.com/avegancafe/claude-plugin-task-graph) | A live task graph pane you and Claude edit together: Claude records, claims and completes the outcomes you ask for, and your edits in the pane reach it. A mod. |
+| [**ghost**](https://github.com/avegancafe/ghost-plugin) | Removes your own info from data brokers and people search sites: a dynamic workflow finds and double-checks your listings, and requests go out only after you say yes. Tracks each one for a weekly recheck. |
 
 ## Install a plugin
 
@@ -30,6 +31,7 @@ My personal [Claude Code](https://docs.anthropic.com/en/docs/claude-code) plugin
 /plugin install hairline@avegancafe-marketplace
 /plugin install task-graph@avegancafe-marketplace
 /plugin install ascii-magic-art@avegancafe-marketplace
+/plugin install ghost@avegancafe-marketplace
 ```
 
 Then restart Claude Code.

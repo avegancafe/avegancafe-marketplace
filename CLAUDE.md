@@ -78,6 +78,7 @@ README.md, CONTRIBUTING.md, CHANGELOG.md
 | `hairline` | `avegancafe/claude-plugin-hairline` |
 | `task-graph` | `avegancafe/claude-plugin-task-graph` |
 | `ascii-magic-art` | `avegancafe/ascii-magic-art` (a fork of upstream, so it keeps upstream's name) |
+| `ghost` | `avegancafe/ghost-plugin` |
 
 `avegancafe`, `juliet` and `duet` were vendored here under `plugins/` until
 marketplace 3.10.0; each moved to its own repo with its history.
